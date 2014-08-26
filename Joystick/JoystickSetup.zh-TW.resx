@@ -112,10 +112,10 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="expo_ch1.Location" type="System.Drawing.Point, System.Drawing">
@@ -133,23 +133,11 @@
   <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
     <value>31, 13</value>
   </data>
-  <data name="label1.Text" xml:space="preserve">
-    <value>橫滾</value>
-  </data>
-  <data name="label2.Text" xml:space="preserve">
-    <value>俯仰</value>
-  </data>
   <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
     <value>31, 13</value>
   </data>
-  <data name="label3.Text" xml:space="preserve">
-    <value>油門</value>
-  </data>
   <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
     <value>31, 13</value>
-  </data>
-  <data name="label4.Text" xml:space="preserve">
-    <value>尾舵</value>
   </data>
   <data name="revCH1.Location" type="System.Drawing.Point, System.Drawing">
     <value>429, 69</value>
@@ -166,9 +154,6 @@
   <data name="label5.Size" type="System.Drawing.Size, System.Drawing">
     <value>31, 13</value>
   </data>
-  <data name="label5.Text" xml:space="preserve">
-    <value>搖桿</value>
-  </data>
   <data name="label6.Location" type="System.Drawing.Point, System.Drawing">
     <value>323, 47</value>
   </data>
@@ -178,14 +163,8 @@
   <data name="label7.Size" type="System.Drawing.Size, System.Drawing">
     <value>31, 13</value>
   </data>
-  <data name="label7.Text" xml:space="preserve">
-    <value>輸出</value>
-  </data>
   <data name="label8.Size" type="System.Drawing.Size, System.Drawing">
     <value>55, 13</value>
-  </data>
-  <data name="label8.Text" xml:space="preserve">
-    <value>控制器軸</value>
   </data>
   <data name="label9.Location" type="System.Drawing.Point, System.Drawing">
     <value>427, 47</value>
@@ -193,14 +172,8 @@
   <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
     <value>31, 13</value>
   </data>
-  <data name="label9.Text" xml:space="preserve">
-    <value>反向</value>
-  </data>
   <data name="label10.Size" type="System.Drawing.Size, System.Drawing">
     <value>40, 13</value>
-  </data>
-  <data name="label10.Text" xml:space="preserve">
-    <value>按鍵 1</value>
   </data>
   <data name="CMB_butt1action.Location" type="System.Drawing.Point, System.Drawing">
     <value>323, 192</value>
@@ -211,26 +184,17 @@
   <data name="label11.Size" type="System.Drawing.Size, System.Drawing">
     <value>40, 13</value>
   </data>
-  <data name="label11.Text" xml:space="preserve">
-    <value>按鍵 2</value>
-  </data>
   <data name="CMB_butt3action.Location" type="System.Drawing.Point, System.Drawing">
     <value>323, 250</value>
   </data>
   <data name="label12.Size" type="System.Drawing.Size, System.Drawing">
     <value>40, 13</value>
   </data>
-  <data name="label12.Text" xml:space="preserve">
-    <value>按鍵 3</value>
-  </data>
   <data name="CMB_butt4action.Location" type="System.Drawing.Point, System.Drawing">
     <value>323, 279</value>
   </data>
   <data name="label13.Size" type="System.Drawing.Size, System.Drawing">
     <value>40, 13</value>
-  </data>
-  <data name="label13.Text" xml:space="preserve">
-    <value>按鍵 4</value>
   </data>
   <data name="BUT_detch4.Location" type="System.Drawing.Point, System.Drawing">
     <value>149, 146</value>
@@ -289,9 +253,6 @@
   <data name="BUT_detbutton1.Size" type="System.Drawing.Size, System.Drawing">
     <value>61, 23</value>
   </data>
-  <data name="BUT_detbutton1.Text" xml:space="preserve">
-    <value>自動檢測</value>
-  </data>
   <data name="Progbutt1.Location" type="System.Drawing.Point, System.Drawing">
     <value>215, 191</value>
   </data>
@@ -301,26 +262,17 @@
   <data name="BUT_detbutton2.Size" type="System.Drawing.Size, System.Drawing">
     <value>61, 23</value>
   </data>
-  <data name="BUT_detbutton2.Text" xml:space="preserve">
-    <value>自動檢測</value>
-  </data>
   <data name="Progbutt3.Location" type="System.Drawing.Point, System.Drawing">
     <value>215, 249</value>
   </data>
   <data name="BUT_detbutton3.Size" type="System.Drawing.Size, System.Drawing">
     <value>61, 23</value>
   </data>
-  <data name="BUT_detbutton3.Text" xml:space="preserve">
-    <value>自動檢測</value>
-  </data>
   <data name="Progbutt4.Location" type="System.Drawing.Point, System.Drawing">
     <value>215, 278</value>
   </data>
   <data name="BUT_detbutton4.Size" type="System.Drawing.Size, System.Drawing">
     <value>61, 23</value>
-  </data>
-  <data name="BUT_detbutton4.Text" xml:space="preserve">
-    <value>自動檢測</value>
   </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -398,7 +350,181 @@
       AAf4AAAP/AAAH/4AAD//gAD//+AD//////8=
     </value>
   </data>
-  <data name="$this.Text" xml:space="preserve">
-    <value>搖桿</value>
+  <data name="BUT_detch5.Text" xml:space="preserve">
+    <value>自動檢測</value>
+  </data>
+  <data name="BUT_detch6.Text" xml:space="preserve">
+    <value>自動檢測</value>
+  </data>
+  <data name="BUT_detch7.Text" xml:space="preserve">
+    <value>自動檢測</value>
+  </data>
+  <data name="BUT_detch8.Text" xml:space="preserve">
+    <value>自動檢測</value>
+  </data>
+  <data name="CHK_elevons.Text" xml:space="preserve">
+    <value>Elevons</value>
+  </data>
+  <data name="CMB_CH1.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH1.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH1.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH1.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="CMB_CH2.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH2.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH2.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH2.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="CMB_CH3.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH3.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH3.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH3.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="CMB_CH4.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH4.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH4.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH4.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="CMB_CH5.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH5.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH5.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH5.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="CMB_CH6.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH6.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH6.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH6.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="CMB_CH7.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH7.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH7.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH7.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="CMB_CH8.Items" xml:space="preserve">
+    <value>RZ</value>
+  </data>
+  <data name="CMB_CH8.Items1" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="CMB_CH8.Items2" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="CMB_CH8.Items3" xml:space="preserve">
+    <value>SL1</value>
+  </data>
+  <data name="expo_ch1.Text" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="expo_ch2.Text" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="expo_ch3.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="expo_ch4.Text" xml:space="preserve">
+    <value>30</value>
+  </data>
+  <data name="expo_ch5.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="expo_ch6.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="expo_ch7.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="expo_ch8.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Roll</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>CH 5</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>CH 6</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>CH 7</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>CH 8</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>載入設定檔</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Pitch</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Throttle</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Rudder</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>遙桿</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Expo</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Controller Axis</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>反向</value>
   </data>
 </root>
