@@ -192,4 +192,7 @@
   <data name="backstageViewPagewizard.Text" xml:space="preserve">
     <value>向导</value>
   </data>
+  <data name="backstageViewPagehwbt.Text" xml:space="preserve">
+    <value>蓝牙设置</value>
+  </data>
 </root>
