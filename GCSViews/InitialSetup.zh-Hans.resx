@@ -190,4 +190,7 @@
   <data name="backstageViewPageaccel.Text" xml:space="preserve">
     <value>加速度计校准</value>
   </data>
+  <data name="backstageViewPageParachute.Text" xml:space="preserve">
+    <value>降落伞</value>
+  </data>
 </root>
