@@ -552,7 +552,7 @@
    <ProjectReference Include="ExtLibs\Mavlink\MAVLink.csproj" />
    <ProjectReference Include="ExtLibs\MetaDataExtractorCSharp240d\MetaDataExtractor.csproj" />
    <ProjectReference Include="ExtLibs\MissionPlanner.Drawing\MissionPlanner.Drawing.csproj" />
-   <ProjectReference Include="ExtLibs\mono\mcs\class\System.Windows.Forms\System.Windows.Forms-net_4_x.csproj" />
+   <ProjectReference Include="ExtLibs\mono\mcs\class\System.Windows.Forms\System.Windows.Forms-net_4_x.csproj" Condition="'$(OS)' != 'Windows_NT'" />
    <ProjectReference Include="ExtLibs\netDxf\netDxf.csproj" />
    <ProjectReference Include="ExtLibs\OSDConfigurator\OSDConfigurator.csproj" />
    <ProjectReference Include="ExtLibs\ProjNet\ProjNET.csproj" />

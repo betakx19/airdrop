@@ -1,4 +1,4 @@
-using DotSpatial.Data;
+﻿using DotSpatial.Data;
 using DotSpatial.Projections;
 using GeoUtility.GeoSystem;
 using GeoUtility.GeoSystem.Base;
@@ -71,12 +71,12 @@ namespace MissionPlanner.GCSViews
             if (panelWaypoints.Height <= 30)
             {
                 panelWaypoints.Height = 166;
-                but_mincommands.Text = @"˅";
+                but_mincommands.Text = @"Л…";
             }
             else
             {
                 panelWaypoints.Height = but_mincommands.Height;
-                but_mincommands.Text = @"˄";
+                but_mincommands.Text = @"Л„";
             }
         }
 
@@ -4159,7 +4159,7 @@ namespace MissionPlanner.GCSViews
                     if (file.ToLower().EndsWith("gpkg"))
                     {
 #if !LIB
-                        using (var ogr = OGR.Open(file))
+                        using (var ogr = OGR.OGR.Open(file))
                         {
                             ogr.NewPoint += pnt =>
                             {
@@ -6574,7 +6574,7 @@ Column 1: Field type (RALLY is the only one at the moment -- may have RALLY_LAND
                 string top = "15";
                 bool skipPitch = false;
 
-                // Check if Quadplane with Bit 1 not enabled — skip takeoff pitch input
+                // Check if Quadplane with Bit 1 not enabled вЂ” skip takeoff pitch input
                 if (MainV2.comPort.MAV.param.ContainsKey("Q_OPTIONS"))
                 {
                     if (((int)MainV2.comPort.MAV.param["Q_OPTIONS"] & (1 << 1)) == 0)
@@ -7035,12 +7035,12 @@ Column 1: Field type (RALLY is the only one at the moment -- may have RALLY_LAND
                 if (L10N.ConfigLang.IsChildOf(CultureInfo.GetCultureInfo("zh-Hans")))
                 {
                     CustomMessageBox.Show(
-                        "亲爱的中国用户，为保证地图使用正常，已为您将默认地图自动切换到具有中国特色的【谷歌中国卫星地图】！\r\n与默认【谷歌卫星地图】的区别：使用.cn服务器，加入火星坐标修正\r\n如果您所在的地区仍然无法使用，天书同时推荐必应或高德地图，其它地图由于没有加入坐标修正功能，为确保飞行安全，请谨慎选择",
-                        "默认地图已被切换");
+                        "дєІз€±зљ„дё­е›Ѕз”Ёж€·пјЊдёєдїќиЇЃењ°е›ѕдЅїз”Ёж­ЈеёёпјЊе·Ідёєж‚Ёе°†й»и®¤ењ°е›ѕи‡ЄеЉЁе€‡жЌўе€°е…·жњ‰дё­е›Ѕз‰№и‰Ізљ„гЂђи°·ж­Њдё­е›ЅеЌ«жџењ°е›ѕгЂ‘пјЃ\r\nдёЋй»и®¤гЂђи°·ж­ЊеЌ«жџењ°е›ѕгЂ‘зљ„еЊєе€«пјљдЅїз”Ё.cnжњЌеЉЎе™ЁпјЊеЉ е…ҐзЃ«жџеќђж ‡дї®ж­Ј\r\nе¦‚жћњж‚Ёж‰ЂењЁзљ„ењ°еЊєд»Ќз„¶ж— жі•дЅїз”ЁпјЊе¤©д№¦еђЊж—¶жЋЁиЌђеї…еє”ж€–й«еѕ·ењ°е›ѕпјЊе…¶е®ѓењ°е›ѕз”±дєЋжІЎжњ‰еЉ е…Ґеќђж ‡дї®ж­ЈеЉџиѓЅпјЊдёєзЎ®дїќйЈћиЎЊе®‰е…ЁпјЊиЇ·и°Ёж…ЋйЂ‰ж‹©",
+                        "й»и®¤ењ°е›ѕе·Іиў«е€‡жЌў");
 
                     try
                     {
-                        var index = GMapProviders.List.FindIndex(x => (x.Name == "谷歌中国卫星地图"));
+                        var index = GMapProviders.List.FindIndex(x => (x.Name == "и°·ж­Њдё­е›ЅеЌ«жџењ°е›ѕ"));
 
                         if (index != -1) comboBoxMapType.SelectedIndex = index;
                     }
@@ -8287,3 +8287,5 @@ Column 1: Field type (RALLY is the only one at the moment -- may have RALLY_LAND
         }
     }
 }
+
+

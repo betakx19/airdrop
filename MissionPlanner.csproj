@@ -120,7 +120,7 @@
     <ProjectReference Include="ExtLibs\Controls\MissionPlanner.Controls.csproj" />
     <ProjectReference Include="ExtLibs\Core\Core.csproj" />
     <ProjectReference Include="ExtLibs\DirectShowLib\DirectShowLib.csproj" />
-    <ProjectReference Include="ExtLibs\GDAL\GDAL.NET.csproj" />
+    <!-- <ProjectReference Include="ExtLibs\GDAL\GDAL.NET.csproj" /> -->
     <ProjectReference Include="ExtLibs\GeoUtility\GeoUtility.csproj" />
     <ProjectReference Include="ExtLibs\GMap.NET.Core\GMap.NET.Core.csproj" />
     <ProjectReference Include="ExtLibs\GMap.NET.Drawing\GMap.NET.Drawing.csproj" />
@@ -1189,5 +1189,7 @@
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="plugins\example23-switch.resx" />
-  </ItemGroup>
-</Project>
+  </ItemGroup></Project>
+
+
+
